@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anjali Devi | Full Stack Developer</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#0f172a;
+color:white;
+}
+
+nav{
+position:fixed;
+top:0;
+width:100%;
+background:rgba(15,23,42,0.95);
+padding:20px 10%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+z-index:1000;
+backdrop-filter:blur(10px);
+}
+
+.logo{
+font-size:1.5rem;
+font-weight:700;
+color:#8b5cf6;
+}
+
+nav ul{
+display:flex;
+gap:25px;
+list-style:none;
+}
+
+nav a{
+text-decoration:none;
+color:white;
+transition:.3s;
+}
+
+nav a:hover{
+color:#8b5cf6;
+}
+
+.hero{
+min-height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+padding:120px 10%;
+gap:60px;
+flex-wrap:wrap;
+}
+
+.hero-img img{
+width:320px;
+height:320px;
+border-radius:50%;
+object-fit:cover;
+border:6px solid #8b5cf6;
+box-shadow:0 0 30px #8b5cf6;
+}
+
+.hero-text{
+max-width:600px;
+}
+
+.hero-text h1{
+font-size:3rem;
+margin-bottom:15px;
+}
+
+.hero-text span{
+color:#8b5cf6;
+}
+
+.hero-text p{
+font-size:1.1rem;
+line-height:1.8;
+margin-bottom:25px;
+}
+
+.btn{
+display:inline-block;
+padding:12px 30px;
+background:#8b5cf6;
+color:white;
+border-radius:30px;
+text-decoration:none;
+font-weight:600;
+transition:.3s;
+}
+
+.btn:hover{
+transform:translateY(-3px);
+}
+
+section{
+padding:90px 10%;
+}
+
+.title{
+text-align:center;
+font-size:2.2rem;
+margin-bottom:50px;
+color:#8b5cf6;
+}
+
+.skills{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+}
+
+.skill-card{
+background:#1e293b;
+padding:25px;
+border-radius:15px;
+text-align:center;
+transition:.3s;
+}
+
+.skill-card:hover{
+transform:translateY(-8px);
+}
+
+.projects{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:25px;
+}
+
+.project-card{
+background:#1e293b;
+padding:25px;
+border-radius:15px;
+}
+
+.project-card h3{
+color:#8b5cf6;
+margin-bottom:10px;
+}
+
+.project-card p{
+line-height:1.7;
+margin-bottom:15px;
+}
+
+.project-card a{
+color:#8b5cf6;
+text-decoration:none;
+}
+
+.contact{
+text-align:center;
+}
+
+.contact a{
+display:block;
+margin:12px 0;
+color:white;
+text-decoration:none;
+}
+
+footer{
+text-align:center;
+padding:30px;
+background:#020617;
+}
+
+@media(max-width:768px){
+.hero-text h1{
+font-size:2.2rem;
+}
+
+.hero-img img{
+width:250px;
+height:250px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<div class="logo">Anjali.dev</div>
+
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<section class="hero" id="about">
+
+<div class="hero-img">
+<img src="profile.jpeg" alt="Anjali">
+</div>
+
+<div class="hero-text">
+<h1>Hi, I'm <span>Anjali Devi</span></h1>
+
+<p>
+Full Stack Developer and AI/ML Enthusiast passionate about building scalable web applications and solving real-world problems through technology.
+</p>
+
+<a href="Vemireddy Anjali Devi Resume.pdf" class="btn">Download Resume</a>
+
+</div>
+
+</section>
+
+<section id="skills">
+
+<h2 class="title">Technical Skills</h2>
+
+<div class="skills">
+
+<div class="skill-card">
+<h3>Frontend</h3>
+<p>React.js<br>HTML<br>CSS<br>JavaScript</p>
+</div>
+
+<div class="skill-card">
+<h3>Backend</h3>
+<p>Node.js<br>Express.js<br>REST APIs</p>
+</div>
+
+<div class="skill-card">
+<h3>Database</h3>
+<p>MongoDB<br>MySQL</p>
+</div>
+
+<div class="skill-card">
+<h3>Languages</h3>
+<p>Java<br>Python<br>JavaScript</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="projects">
+
+<h2 class="title">Featured Projects</h2>
+
+<div class="projects">
+
+<div class="project-card">
+<h3>Mood Art AI</h3>
+<p>
+AI image generator built using React, Node.js, Express and MongoDB with Hugging Face integration.
+</p>
+<a href="https://github.com/AnjaliDevi256/Mood-Art-App">
+View Project →
+</a>
+</div>
+
+<div class="project-card">
+<h3>Task Manager App</h3>
+<p>
+Full stack task management application with JWT authentication and CRUD operations.
+</p>
+<a href="https://github.com/AnjaliDevi256/Task_Manager">
+View Project →
+</a>
+</div>
+
+<div class="project-card">
+<h3>Early Disease Prediction</h3>
+<p>
+Machine learning project using Python and Streamlit for healthcare predictions.
+</p>
+<a href="#">
+Live Demo →
+</a>
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2 class="title">Contact Me</h2>
+
+<div class="contact">
+
+<a href="mailto:anjalidevivemireddy2006@gmail.com">
+📧 anjalidevivemireddy2006@gmail.com
+</a>
+
+<a href="https://github.com/AnjaliDevi256">
+💻 GitHub
+</a>
+
+<a href="https://linkedin.com/in/anjali-devi-vemireddy">
+🔗 LinkedIn
+</a>
+
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 Anjali Devi. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
